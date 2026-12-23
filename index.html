@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home - williamakoto</title>
+  <link rel="icon" href="img/logo-mono.png">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-bs-theme', t);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Karla:wght@700&family=Open+Sans:wght@400;500;600&family=Montserrat:wght@400;500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== HERO + NAV ===== -->
+  <header class="hero" id="home">
+    <nav class="site-nav navbar navbar-expand-xl navbar-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand brand-name" href="#home">William Akoto, BCS, MBA</a>
+
+        <!-- always visible, on phones too -->
+        <div class="nav-actions order-xl-2">
+          <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode" title="Toggle light / dark mode">
+            <i class="bi bi-moon-stars-fill icon-moon"></i><i class="bi bi-sun-fill icon-sun"></i>
+          </button>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse order-xl-1" id="mainNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="#home"><span>Home</span></a></li>
+            <li class="nav-item"><a class="nav-link" href="#about"><span>About</span></a></li>
+            <li class="nav-item"><a class="nav-link" href="#news"><span>News</span></a></li>
+            <li class="nav-item"><a class="nav-link" href="#topics"><span>Blog</span></a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact"><span>Contact</span></a></li>
+          </ul>
+          <div class="nav-social d-flex align-items-center">
+            <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 448 448" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M100 448H7V149h93zM53.500 108C24 108 0 83.500 0 54a53.500 53.500 0 0 1 107 0c0 29.500-24 54-53.500 54zM448 448h-93V302c0-35-1-79-48-79-49 0-56 38-56 77v148h-93V149h89v41h1c12-24 43-48 88-48 94 0 111 62 111 142z"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container container-narrow hero-content">
+      <div class="row">
+        <div class="col-lg-6 offset-lg-6 hero-copy">
+          <p class="hero-roles"><span class="text-nowrap">Government Executive&nbsp;|</span> <span class="text-nowrap">C-Suite Leader&nbsp;|</span><br class="d-lg-none"> <span class="text-nowrap">Entrepreneur&nbsp;|</span> <span class="text-nowrap">Investor</span></p>
+          <a href="#contact" class="btn btn-hero">Let's Work Together</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- soft curve joining the photo to the next section -->
+    <svg class="hero-curve" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <path class="curve-fill" d="M0 3 Q720 143 1440 3 V80 H0 Z"/>
+      <path class="curve-line" d="M0 3 Q720 143 1440 3"/>
+    </svg>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- ===== SKILL SET (Consulting Services) ===== -->
+    <section class="section-skills" id="services">
+      <div class="container container-narrow text-center">
+        <h3 class="skills-title">William's Skill Set</h3>
+        <p class="skills-line"><span>Strategic Communications&nbsp;<b>|</b></span> <span>Marketing&nbsp;<b>|</b></span> <span>Government Relations&nbsp;<b>|</b></span> <span>Public &amp; Corporate Affairs&nbsp;<b>|</b></span> <span>External Relations&nbsp;<b>|</b></span> <span>Political Strategist</span></p>
+        <div id="skillWheel" class="skill-wheel" role="img" aria-label="Skill wheel: Strategic Communications, Marketing, Government Relations, Public and Corporate Affairs, External Relations, Political Strategist"></div>
+      </div>
+    </section>
+
+    <!-- ===== NEWS ===== -->
+    <section class="section-news" id="news">
+      <div class="container container-narrow">
+        <h6 class="eyebrow-center">News</h6>
+        <div class="row row-cols-2 row-cols-md-5 g-0 news-grid">
+          <div class="col"><div class="news-cell"><span class="logo logo-yahoo">YAHOO!<small>FINANCE</small></span></div></div>
+          <div class="col"><div class="news-cell"><span class="logo logo-metro">metro</span></div></div>
+          <div class="col"><div class="news-cell"><span class="logo logo-gazette"><small>St. Albert</small>Gazette</span></div></div>
+          <div class="col"><div class="news-cell"><span class="logo logo-media">MEDIA<br>PLANET</span></div></div>
+          <div class="col"><div class="news-cell"><span class="logo logo-citytv">Citytv</span></div></div>
+          <div class="col"><div class="news-cell"><span class="logo logo-globe">Globe Advisor</span></div></div>
+          <div class="col"><div class="news-cell"><span class="logo logo-ctv">CTV</span></div></div>
+          <div class="col"><div class="news-cell"><span class="logo logo-weal">the WEAL</span></div></div>
+          <div class="col"><div class="news-cell"><span class="logo logo-beacon">Beacon News<small>Independent Online News</small></span></div></div>
+          <div class="col"><div class="news-cell"><span class="logo logo-sun">SUN</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TOPICS ===== -->
+    <section class="section-topics" id="topics">
+      <div class="container container-narrow">
+        <h2 class="section-title text-center">Topics I Discuss</h2>
+        <div class="row row-cols-2 row-cols-md-4 g-4 topics-grid justify-content-center">
+          <div class="col"><span class="topic-num">01.</span><h5>Politics</h5><p>Policy, government and how decisions get made.</p></div>
+          <div class="col"><span class="topic-num">02.</span><h5>Leadership</h5><p>Leading people and organizations with purpose.</p></div>
+          <div class="col"><span class="topic-num">03.</span><h5>Entrepreneurship</h5><p>Starting, funding and growing a business.</p></div>
+          <div class="col"><span class="topic-num">04.</span><h5>Marketing Communications</h5><p>Brand, messaging and media that reach people.</p></div>
+          <div class="col"><span class="topic-num">05.</span><h5>Trending</h5><p>The stories and ideas people are talking about.</p></div>
+          <div class="col"><span class="topic-num">06.</span><h5>Personal Finance</h5><p>Earning, saving and investing with a plan.</p></div>
+          <div class="col"><span class="topic-num">07.</span><h5>Black Excellence</h5><p>Celebrating Black achievement and impact.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section-about" id="about">
+      <div class="container container-narrow">
+        <div class="row">
+          <div class="col-md-7">
+            <span class="eyebrow">About Me</span>
+            <h2 class="about-title">I'm William Akoto<br>BCS, MBA.<br>I Help Entrepreneurs Build Their Dreams.</h2>
+          </div>
+          <div class="col-md-5 about-right">
+            <span class="about-rule"></span>
+            <p class="about-text">With over 13 years' experience, William's focus is to increase company visibility, develop and execute top-notch measureable marketing solutions, implement brand leadership tactics, and manage media relations effectively for organizations and public figures.<br>Coupled with strong aptitude in online marketing, William has executed numerous online campaigns that transform target market into clients, consumers, and supporters.</p>
+            <a href="#contact" class="btn btn-outline-indigo btn-sm-caps" data-bs-toggle="modal" data-bs-target="#contactModal">Get in Touch</a>
+          </div>
+        </div>
+
+        <div class="row mt-5 pt-3 align-items-end">
+          <div class="col-md-5">
+            <div class="about-photo"><img src="img/portrait.jpg" alt="William Akoto" loading="lazy"></div>
+          </div>
+          <div class="col-md-6 offset-md-1 mt-4 mt-md-0">
+            <i class="bi bi-quote quote-mark"></i>
+            <p class="about-quote">Enim accumsan cras semper metus ante vitae massa aliquam nec, diam pulvinar nisl, egestas quam pharetra nunc magna consequat orci viverra quis aliquam tortor</p>
+            <svg class="signature" viewBox="0 0 90 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M2 30 Q8 6 14 24 Q16 42 24 14 Q28 4 30 22 Q34 36 44 20 Q54 4 60 18 Q66 30 76 14 Q82 8 88 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="section-testimonials" id="testimonials">
+      <div class="container container-narrow position-relative">
+        <i class="bi bi-quote testi-watermark" aria-hidden="true"></i>
+        <span class="eyebrow">Testimonials</span>
+        <h2 class="testi-title">What Clients Are Saying</h2>
+
+        <div class="row g-0 testi-grid">
+          <div class="col-md-6">
+            <article class="testi">
+              <img class="avatar" src="img/avatar-1.svg" alt="Daniel Johnson">
+              <div>
+                <p>“Justo vestibulum risus imperdiet consectetur consectetur pretium urna augue etiam risus accumsan volutpat urna, eu semper enim, est aliquam laoreet urna fringilla viverra.”</p>
+                <span class="testi-name">Daniel Johnson</span>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6">
+            <article class="testi">
+              <img class="avatar" src="img/avatar-2.svg" alt="Julia Michele">
+              <div>
+                <p>“Ullamcorper enim at amet eget faucibus morbi ornare feugiat posuere blandit donec sit quis lectus eget faucibus scelerisque duis.”</p>
+                <span class="testi-name">Julia Michele</span>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6">
+            <article class="testi">
+              <img class="avatar" src="img/avatar-3.svg" alt="Robert Green">
+              <div>
+                <p>"Semper duis tellus orci nulla nibh elementum purus, pretium facilisi vel eget amet, diam lacinia tempus tristique euismod viverra fusce risus euismod amet."</p>
+                <span class="testi-name">Robert Green</span>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6">
+            <article class="testi">
+              <img class="avatar" src="img/avatar-4.svg" alt="Oliver Goodman">
+              <div>
+                <p>"Vitae erat pretium, interdum et, massa, nunc rutrum at lectus lectus aenean etiam nulla nibh ipsum commodo eu nibh scelerisque pharetra, sem netus risus."</p>
+                <span class="testi-name">Oliver Goodman</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="section-cta" id="contact">
+      <div class="container container-narrow text-center">
+        <h2 class="cta-title">If You Have Any Question,<br>Feel Free to Call</h2>
+        <p class="cta-phones">
+          <a href="tel:+14036184030"><small>Canada</small>+1 403 618 4030</a>
+          <a href="tel:+233244316193"><small>Ghana</small>+233 24 431 6193</a>
+        </p>
+        <p class="cta-text">Whether you need help with public affairs, communications or marketing,<br class="d-none d-md-inline"> William would be glad to hear from you.</p>
+        <a href="#" class="btn btn-indigo" data-bs-toggle="modal" data-bs-target="#contactModal">Let's Work Together</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container container-narrow">
+      <div class="row gy-4">
+        <div class="col-md-3">
+          <a href="#home" class="footer-logo">William Akoto</a>
+          <p class="footer-about">Government executive, entrepreneur and strategic communications leader, working across Canada and Ghana.</p>
+          <div class="footer-social d-flex gap-3">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <h5 class="footer-head">Services</h5>
+          <ul class="list-unstyled footer-links">
+            <li><a href="#contact" data-bs-toggle="modal" data-bs-target="#contactModal" data-service="One-on-one Coaching">One-on-one Coaching</a></li>
+            <li><a href="#contact" data-bs-toggle="modal" data-bs-target="#contactModal" data-service="Group Coaching">Group Coaching</a></li>
+            <li><a href="#contact" data-bs-toggle="modal" data-bs-target="#contactModal" data-service="Workshop Facilitation">Workshop Facilitation</a></li>
+            <li><a href="#contact" data-bs-toggle="modal" data-bs-target="#contactModal" data-service="Keynotes &amp; Seminars">Keynotes &amp; Seminars</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3 col-6">
+          <h5 class="footer-head">Quick Links</h5>
+          <ul class="list-unstyled footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h5 class="footer-head">Contact Info</h5>
+          <ul class="list-unstyled footer-links">
+            <li>Canada</li>
+            <li><a href="mailto:williambakoto@gmail.com">williambakoto<wbr>@gmail.com</a></li>
+            <li>Canada: <a class="text-nowrap" href="tel:+14036184030">+1 403 618 4030</a></li>
+            <li>Ghana: <a class="text-nowrap" href="tel:+233244316193">+233 24 431 6193</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom d-flex align-items-center justify-content-between flex-wrap gap-2">
+        <span>© <span id="year">2025</span> <a href="#home">williamakoto</a></span>
+        <span>Powered by <a href="#home">williamakoto</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Contact modal (opened by "Let's Work Together") -->
+  <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <form class="modal-content" id="contactForm" name="contact" novalidate>
+        <input type="text" name="_honey" class="d-none" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="modal-header border-0">
+          <h5 class="modal-title" id="contactModalLabel">Let's Work Together</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="mb-3">
+            <label for="cName" class="form-label">Name</label>
+            <input type="text" class="form-control" id="cName" name="name" autocomplete="name" required>
+            <div class="invalid-feedback">Please enter your name.</div>
+          </div>
+          <div class="mb-3">
+            <label for="cEmail" class="form-label">Email</label>
+            <input type="email" class="form-control" id="cEmail" name="email" autocomplete="email" required>
+            <div class="invalid-feedback">Please enter a valid email.</div>
+          </div>
+          <div class="mb-3">
+            <label for="cMsg" class="form-label">Message</label>
+            <textarea class="form-control" id="cMsg" name="message" rows="4" required></textarea>
+            <div class="invalid-feedback">Please write a short message.</div>
+          </div>
+          <div class="alert alert-success d-none mb-0" id="contactOk" role="alert">Thank you! Your message has been sent. William will be in touch soon.</div>
+          <div class="alert alert-danger d-none mb-0" id="contactErr" role="alert">
+            Sorry, we couldn't send your message from this page. Please send it by email instead (it's already written for you):
+            <div class="mt-2 d-flex flex-wrap gap-2">
+              <a href="#" id="contactGmail" class="btn btn-sm btn-light" target="_blank" rel="noopener">Open in Gmail</a>
+              <a href="#" id="contactMailto" class="btn btn-sm btn-outline-light">Open in email app</a>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer border-0">
+          <button type="submit" class="btn btn-indigo" id="contactSubmit">Send Message</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <button id="toTop" class="to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
